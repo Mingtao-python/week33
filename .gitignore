@@ -1,2 +1,11 @@
 /Week33_Theory_Assignment.docx
 Python helper 2.ahk
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+artifacts/*.db
+artifacts/
+data/*.sqlite3
+audit.jsonl
