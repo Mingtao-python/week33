@@ -1,0 +1,21 @@
+{
+  "repetitions_per_case": 100,
+  "route": "GET /api/v1/readings/1",
+  "valid_key": {
+    "count": 100,
+    "median_ms": 2.5071,
+    "p95_ms": 2.891,
+    "min_ms": 2.2485,
+    "max_ms": 3.7491,
+    "median_absolute_deviation_ms": 0.1001
+  },
+  "invalid_key": {
+    "count": 100,
+    "median_ms": 2.3708,
+    "p95_ms": 2.8827,
+    "min_ms": 2.0032,
+    "max_ms": 15.6039,
+    "median_absolute_deviation_ms": 0.162
+  },
+  "limitations": "Local in-process TestClient only; invalid auth exits early, so workloads differ. Timing is descriptive and not a production or general performance claim."
+}
